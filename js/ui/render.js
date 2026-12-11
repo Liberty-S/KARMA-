@@ -5,7 +5,7 @@
   const C = K.CFG, U = K.U;
   // 主菜单背景图片
   const titleBg = new Image();
-  titleBg.src = 'assets/images/title-bg.png';
+  titleBg.src = 'assets/images/title-bg.webp';
   const Render = {
     fogT: 0,
 
